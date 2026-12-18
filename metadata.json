@@ -1,0 +1,6 @@
+{
+  "name": "EventSphere",
+  "description": "Discover events, concerts, Garba festivals, comedy specials, and tech summits across Gujarat and India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
